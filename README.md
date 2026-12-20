@@ -1,6 +1,6 @@
 # k-workflow-planner
 
-K0944 · 依赖阶段规划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0944 · 依赖阶段规划 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 工作流依赖阶段规划器，校验作业依赖（needs）无环性并按最长依赖链计算并行执行阶段波次数。
 
@@ -11,7 +11,7 @@ K0944 · 依赖阶段规划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import workflow_planner;`：
 
 ```sh
-k add kense-labs/k-workflow-planner --version "^0.1.0"
+k add kense-labs/k-workflow-planner --version "^0.1.1"
 k lock
 k audit
 ```
