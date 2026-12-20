@@ -1,0 +1,8 @@
+{
+  "scope": "工作流依赖阶段规划器，校验作业依赖（needs）无环性并按最长依赖链计算并行执行阶段波次数。",
+  "domain": "3 作业依赖拓扑（并行/链式/自环/二元环/悬空依赖）共 24 组阶段规划验证。",
+  "mutant": [
+    "        if d > max_stage { max_stage = d; }",
+    "        if d < max_stage { max_stage = d; }"
+  ]
+}
