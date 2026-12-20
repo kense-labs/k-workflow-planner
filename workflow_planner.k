@@ -1,7 +1,7 @@
 namespace workflow_planner;
 
 import std;
-import .internal.core;
+import .internal.workflow_planner_core;
 
 struct StagePlan {
     ok:          bool = false,
@@ -23,7 +23,7 @@ fn plan_stages(n: i64, needs: const i64[:]) -> StagePlan {
     }
     var max_stage: i64 = 0;
     for i in 0..n {
-        let d = core::chain_depth(needs, n, i);
+        let d = workflow_planner_core::chain_depth(needs, n, i);
         if d < 0 {
             return StagePlan { ok: false, rc: 2, .. };
         }

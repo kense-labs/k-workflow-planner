@@ -1,4 +1,4 @@
-namespace core;
+namespace workflow_planner_core;
 
 import std;
 
