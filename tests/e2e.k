@@ -10,5 +10,8 @@ fn main() {
     let e = workflow_planner::plan_stages(3, cyc[..]);
     assert(!e.ok && e.rc == 2);
     assert(workflow_planner::planner_diagnostic(e.rc) == "cyclic_or_missing_job_dependency");
+    assert(workflow_planner::planner_diagnostic(99) == "unknown_error");
+    let e1 = workflow_planner::plan_stages(0, chain[..]);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }

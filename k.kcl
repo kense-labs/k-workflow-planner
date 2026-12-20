@@ -1,6 +1,6 @@
 package {
     name = "workflow_planner"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0944 K 依赖阶段规划 (开发与运维 / 持续集成)"
